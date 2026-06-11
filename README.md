@@ -1,4 +1,6 @@
 # Exp_2_Simple-Spring-Boot-MVC-Application
+## NAME : MOULISHWAR G
+## REGISTER NO : 2305001020
 
 ## AIM:
 To develop a Simple Spring Boot MVC (Model-View-Controller) Application that uses a Controller to handle HTTP requests, a Model to pass data, and a View (Thymeleaf) to render dynamic HTML pages.
@@ -139,6 +141,16 @@ public class HomeController {
 </html>
 
 ### application.properties:
- server.port=8081
+ server.port=8080
+
+### OUTPUT:
+
+<img width="820" height="474" alt="image" src="https://github.com/user-attachments/assets/ec5a078a-d2df-4593-94dd-92cef80c10b4" />
+
+### RESULT:
+
+
+Thus,the simple spring boot application using MVC was implemented and executed successfully.
+
 
 
