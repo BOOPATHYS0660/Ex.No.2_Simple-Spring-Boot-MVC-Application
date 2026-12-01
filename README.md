@@ -1,7 +1,4 @@
 # Exp_2_Simple-Spring-Boot-MVC-Application
-## NAME : MOULISHWAR G
-## REGISTER NO : 2305001020
-
 ## AIM:
 To develop a Simple Spring Boot MVC (Model-View-Controller) Application that uses a Controller to handle HTTP requests, a Model to pass data, and a View (Thymeleaf) to render dynamic HTML pages.
 
